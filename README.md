@@ -18,8 +18,14 @@ additive, multiplicative and affine ciphers.
 3. Run the app: `python main.py`
 
 ## What I learned
-Short note on what you practiced, for example the maths behind
-the ciphers and building a GUI.
+- How additive, multiplicative and affine ciphers work, including the
+  modular arithmetic behind them
+- Why the key matters: for multiplicative and affine ciphers the key
+  must be coprime with the alphabet size, or decryption won't work
+- How to build a desktop interface with CustomTkinter and connect it
+  to the encryption logic
+- How to organize the code so the cipher functions are separate from
+  the interface
 
 ## Author
-Artur Ivanchenkos.
+Artur Ivanchenko.
